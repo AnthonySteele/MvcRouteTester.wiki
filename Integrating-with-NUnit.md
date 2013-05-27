@@ -27,7 +27,7 @@ First make an assert engine - a class that implements `IAssertEngine`. The class
 		}
 	}
 
-The method `StringsEqualIgnoringCase` is not just a wrapper over "Fail" as then we would lose out on the string comparison details that `StringAssert.AreEqual provides`. 
+The method `StringsEqualIgnoringCase` is not just a wrapper over "Fail" as then we would lose out on the string comparison details that `StringAssert.AreEqual` provides. 
 
 Then make sure to use the assert engine in your tests like this:
 
