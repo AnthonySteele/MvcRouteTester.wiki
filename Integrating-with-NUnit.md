@@ -1,0 +1,41 @@
+MVCRouteTester can easily be integrated with NUnit. 
+
+MVCRouteTester  is now agnostic of unit testing libraries and will fail a test by throwing an exception. This allows it to be used with any unit testing framework and not depend on any of them.
+
+Integration replaces the exception thrown with a regular NUnit assert failure instead. This will provide better error messages and more uniformity.
+
+First make an assert engine - a class that implements `IAssertEngine`. The class looks like this:
+
+	using MvcRouteTester.Assertions;
+	using NUnit.Framework;
+	
+	public class NunitAssertEngine : IAssertEngine
+	{
+		public void Fail(string message)
+		{
+			Assert.Fail(message);
+		}
+
+		public void StringsEqualIgnoringCase(string s1, string s2, string message)
+		{
+			if (string.IsNullOrEmpty(s1) && string.IsNullOrEmpty(s2))
+			{
+				return;
+			}
+
+			StringAssert.AreEqualIgnoringCase(s1, s2, message);
+		}
+	}
+
+Then make sure to use it in your tests like this:
+
+	[TestFixture]
+	public class RoutesTests
+	{
+		[SetUp]
+		public void SetupRouteTests()
+		{
+			RouteAssert.UseAssertEngine(new NunitAssertEngine());
+		}
+		
+		....
