@@ -1,6 +1,6 @@
 MVCRouteTester can easily be integrated with NUnit. 
 
-MVCRouteTester  is now agnostic of unit testing libraries and will fail a test by throwing an exception. This allows it to be used with any unit testing framework and not depend on any of them.
+MVCRouteTester  is now agnostic of unit testing libraries and will fail a test by throwing an exception. This allows it to be used with any unit testing framework and not depend on any of them. But you can inject the dependency on NUnit.
 
 Integration replaces the exception thrown with a regular NUnit assert failure instead. This will provide better error messages and more uniformity.
 
@@ -27,7 +27,7 @@ First make an assert engine - a class that implements `IAssertEngine`. The class
 		}
 	}
 
-The method `StringsEqualIgnoringCase` is not just a wrapper over "Fail" as then we would lose out on the string comparison details that `StringAssert.AreEqual` provides. 
+The method `StringsEqualIgnoringCase` is not just a wrapper over `Fail` as then we would lose out on the string comparison details that `StringAssert.AreEqual` provides. 
 
 Then make sure to use the assert engine in your tests like this:
 
