@@ -27,7 +27,9 @@ First make an assert engine - a class that implements `IAssertEngine`. The class
 		}
 	}
 
-Then make sure to use it in your tests like this:
+The method `StringsEqualIgnoringCase` is not just a wrapper over "Fail" as then we would lose out on the string comparison details that `StringAssert.AreEqual provides`. 
+
+Then make sure to use the assert engine in your tests like this:
 
 	[TestFixture]
 	public class RoutesTests
