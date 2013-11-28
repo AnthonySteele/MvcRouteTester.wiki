@@ -19,4 +19,4 @@ Pull requests on GitHub and other bug reports have come from:
 - [Jason Risch](https://github.com/krimsonkla) contributed two features - Allow model validation to ignore certain properties on the models based on the property attributes, and testing the handler for an ApiRoute.
 - [Steven Kuhn](https://github.com/chartek) found a way to get attribute routing on web routes working in ASP MVC version 5.
 
-Put together by Anthony Steele. 
+Put together by [Anthony Steele](https://github.com/AnthonySteele). 
