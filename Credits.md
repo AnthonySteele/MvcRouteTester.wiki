@@ -4,7 +4,7 @@ and by [Filip W for testing API Routes](http://www.strathweb.com/2012/08/testing
 The idea behind writing strongly typed, fluent tests is from [MvcContrib](http://mvccontrib.codeplex.com). Initial code from MvcContrib hacked on by [Matt Gray](https://github.com/mattgray/) and [Daniel Kalotay](https://github.com/kalotay) at [7digital](http://www.7digital.com/). 
 
 Pull requests on GitHub and other bug reports have come from:
-- [Daniel Seifarth](http://github.com/redxeagle) got it working in .Net 4.0
+- [Daniel Seifarth](http://github.com/redxeagle) got it working in .Net 4.0. It was .Net 4.5 only before that.
 - [Yves Reynhout](https://github.com/yreynhout) removed the dependency on a mocking framework.
 - [Glenn Doten](https://github.com/gdoten) Prompted me to add the ability to specify a request body and to verify that it is bound.
 - [Saladin](https://github.com/saladin) pointed out an issue where expectations could fail incorrectly when controller name and path differ in case.
