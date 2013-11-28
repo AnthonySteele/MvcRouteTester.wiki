@@ -1,5 +1,3 @@
-## Usage
-
 ### Web route usage
 
 Assuming that the routes are declared along these lines: 
