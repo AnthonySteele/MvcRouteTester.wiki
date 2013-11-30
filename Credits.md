@@ -18,6 +18,6 @@ Pull requests on GitHub and other bug reports have come from:
 - [Emma Middlebrook](https://github.com/emzyme20) reported a bug that routes to async methods were not supported.
 - [Jason Risch](https://github.com/krimsonkla) contributed two features - Allow model validation to ignore certain properties on the models based on the property attributes, and testing the handler for an ApiRoute.
 - [Steven Kuhn](https://github.com/chartek) found a way to get attribute routing on web routes working in ASP MVC version 5.
-- [Daniel Watts](https://github.com/danbadge) reported an issue in testing for the absence of an optional parameter.
+- [Daniel Watts](https://github.com/danbadge) reported an issue in testing for the absence of an optional parameter on an Api controller.
 
 Put together by [Anthony Steele](https://github.com/AnthonySteele). 
