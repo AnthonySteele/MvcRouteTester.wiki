@@ -14,6 +14,12 @@ public class HasRouteTests
 	}
 
 	[Test]
+	public void HasRoutesInTable()
+	{
+		Assert.That(routes.Count, Is.GreaterThan(0));
+	}
+
+	[Test]
 	public void HasEmptyRoute()
 	{
 		RouteAssert.HasRoute(routes, "/");
