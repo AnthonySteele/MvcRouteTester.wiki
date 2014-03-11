@@ -32,7 +32,7 @@ public class RouteTests
 	public void Setup()
 	{
 		routes = new RouteCollection();
-		routes.MapAttributeRoutesInAssembly(typeof(HomeAttrController));
+		routes.MapAttributeRoutesInAssembly(typeof(HomeController));
 	}
 
 	[Test]
