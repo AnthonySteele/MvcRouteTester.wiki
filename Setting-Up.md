@@ -1,3 +1,25 @@
+Here's a set up to get you started for routes defined by code. `RouteConfig` is the standard class that sets up eh routing table:
+
+```c#
+[TestFixture]
+public class HasRouteTests
+{
+	private RouteCollection routes;
+	
+	[SetUp]
+	public void MakeRouteTable()
+	{
+		routes = new RouteCollection();
+		RouteConfig.RegisterRoutes(routes);
+	}
+
+	[Test]
+	public void HasEmptyRoute()
+	{
+		RouteAssert.HasRoute(routes, "/");
+	}
+````
+
 Here's a set up for attribute routes:
 
 ```c#
