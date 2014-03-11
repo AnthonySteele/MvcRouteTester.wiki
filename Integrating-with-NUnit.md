@@ -6,38 +6,41 @@ Integration replaces the exception thrown with a regular NUnit assert failure in
 
 First make an assert engine - a class that implements `IAssertEngine`. The class looks like this:
 
-	using MvcRouteTester.Assertions;
-	using NUnit.Framework;
-	
-	public class NunitAssertEngine : IAssertEngine
+```c#
+using MvcRouteTester.Assertions;
+using NUnit.Framework;
+
+public class NunitAssertEngine : IAssertEngine
+{
+	public void Fail(string message)
 	{
-		public void Fail(string message)
-		{
-			Assert.Fail(message);
-		}
-
-		public void StringsEqualIgnoringCase(string s1, string s2, string message)
-		{
-			if (string.IsNullOrEmpty(s1) && string.IsNullOrEmpty(s2))
-			{
-				return;
-			}
-
-			StringAssert.AreEqualIgnoringCase(s1, s2, message);
-		}
+		Assert.Fail(message);
 	}
 
+	public void StringsEqualIgnoringCase(string s1, string s2, string message)
+	{
+		if (string.IsNullOrEmpty(s1) && string.IsNullOrEmpty(s2))
+		{
+			return;
+		}
+
+		StringAssert.AreEqualIgnoringCase(s1, s2, message);
+	}
+}
+```
 The method `StringsEqualIgnoringCase` is not just a wrapper over `Fail` as then we would lose out on the string comparison details that `StringAssert.AreEqual` provides. 
 
 Then make sure to use the assert engine in your tests like this:
 
-	[TestFixture]
-	public class RoutesTests
+```c#
+[TestFixture]
+public class RoutesTests
+{
+	[SetUp]
+	public void SetupRouteTests()
 	{
-		[SetUp]
-		public void SetupRouteTests()
-		{
-			RouteAssert.UseAssertEngine(new NunitAssertEngine());
-		}
-		
-		....
+		RouteAssert.UseAssertEngine(new NunitAssertEngine());
+	}
+	
+	....
+```
