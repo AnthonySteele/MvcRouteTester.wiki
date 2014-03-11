@@ -35,10 +35,4 @@ public class RouteTests
 		routes.MapAttributeRoutesInAssembly(typeof(HomeController));
 	}
 
-	[Test]
-	public void HasRoutesInTable()
-	{
-		Assert.That(routes.Count, Is.GreaterThan(0));
-	}
-
 ```
