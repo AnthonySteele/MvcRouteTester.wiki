@@ -42,3 +42,5 @@ public class RouteTests
 	}
 
 ```
+
+The support for testing attribute routes is enabled by a fragile hack - reflecting into the MVC code to call an internal. If you care about testing attribute routes and want to have a supported way to do this, [see and vote on the issue here](https://aspnetwebstack.codeplex.com/workitem/1445).
