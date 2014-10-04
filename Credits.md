@@ -21,5 +21,6 @@ Pull requests on GitHub and other bug reports have come from:
 - [Daniel Watts](https://github.com/danbadge) reported an issue in testing for the absence of an optional parameter on an Api controller.
 - [MattHooperMT](https://github.com/MattHooperMT) contributed the correct reading of `ActionNameAttribute`.
 - [Alexandr Nikitin](https://github.com/alexandrnikitin) got attribute routing working in ASP MVC 5.1.
-
+- [Joseph Dwyer](https://github.com/josephdwyer) added overloads adding to allow passing headers for custom route constraints.
+- [Mark Carpenter](https://github.com/pwninstein) fixed issues with enums and with async controller methods.
 Put together by [Anthony Steele](https://github.com/AnthonySteele). 
