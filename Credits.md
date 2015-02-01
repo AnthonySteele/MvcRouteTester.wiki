@@ -23,4 +23,14 @@ Pull requests on GitHub and other bug reports have come from:
 - [Alexandr Nikitin](https://github.com/alexandrnikitin) got attribute routing working in ASP MVC 5.1.
 - [Joseph Dwyer](https://github.com/josephdwyer) added overloads adding to allow passing headers for custom route constraints.
 - [Mark Carpenter](https://github.com/pwninstein) fixed issues with enums and with async controller methods.
+
+Version 1.3.1 rolls up code that several people have contributed:
+
+[Srini Ragu](https://github.com/sragu) Support for custom inline constraint resolver with attributes.
+
+Will Appleby added overrides to WebRouteTestMapper to allow supply of IDirectRouteProvider implementation.
+
+[Kevin Corlett](https://github.com/kevincorlett) added a fix for an issue with web Api - it now finds a route with a matching HTTP method where many routes with similar signatures exist.
+
+
 Put together by [Anthony Steele](https://github.com/AnthonySteele). 
