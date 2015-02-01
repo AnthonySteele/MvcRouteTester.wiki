@@ -31,9 +31,7 @@ Pull requests on GitHub and other bug reports have come from:
 Version 1.3.1 rolls up fixes that three people have contributed in the last few months:
 
  - [Srini Ragu](https://github.com/sragu): Support for custom inline constraint resolver with attributes.
-
  - Will Appleby: added overrides to WebRouteTestMapper to allow supply of IDirectRouteProvider implementation.
-
  - [Kevin Corlett](https://github.com/kevincorlett) added a fix for an issue with web Api - it now finds a route with a matching HTTP method where many routes with similar signatures exist.
 
 ----
