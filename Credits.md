@@ -1,7 +1,10 @@
 MvcRouteTester uses the basic ideas and code by [Phil Haack for testing MVC Routes](http://haacked.com/archive/2007/12/16/testing-routes-in-asp.net-mvc.aspx)
 and by [Filip W for testing API Routes](http://www.strathweb.com/2012/08/testing-routes-in-asp-net-web-api/). I have told them both about this use of their code and they are happy to see it here.
 
-The idea behind writing strongly typed, fluent tests is from [MvcContrib](http://mvccontrib.codeplex.com). Initial code from MvcContrib hacked on by [Matt Gray](https://github.com/mattgray/) and [Daniel Kalotay](https://github.com/kalotay) at [7digital](http://www.7digital.com/). 
+The idea behind writing strongly typed, fluent tests is from [MvcContrib](http://mvccontrib.codeplex.com). 
+Initial code from MvcContrib hacked on by [Matt Gray](https://github.com/mattgray/) and [Daniel Kalotay](https://github.com/kalotay) at [7digital](http://www.7digital.com/). 
+
+----
 
 Pull requests on GitHub and other bug reports have come from:
 - [Daniel Seifarth](http://github.com/redxeagle) got it working in .Net 4.0. It was .Net 4.5 only before that.
@@ -24,13 +27,15 @@ Pull requests on GitHub and other bug reports have come from:
 - [Joseph Dwyer](https://github.com/josephdwyer) added overloads adding to allow passing headers for custom route constraints.
 - [Mark Carpenter](https://github.com/pwninstein) fixed issues with enums and with async controller methods.
 
-Version 1.3.1 rolls up code that several people have contributed:
+----
+Version 1.3.1 rolls up fixes that three people have contributed in the last few months:
 
-[Srini Ragu](https://github.com/sragu) Support for custom inline constraint resolver with attributes.
+[Srini Ragu](https://github.com/sragu): Support for custom inline constraint resolver with attributes.
 
-Will Appleby added overrides to WebRouteTestMapper to allow supply of IDirectRouteProvider implementation.
+Will Appleby: added overrides to WebRouteTestMapper to allow supply of IDirectRouteProvider implementation.
 
 [Kevin Corlett](https://github.com/kevincorlett) added a fix for an issue with web Api - it now finds a route with a matching HTTP method where many routes with similar signatures exist.
 
+----
 
 Put together by [Anthony Steele](https://github.com/AnthonySteele). 
