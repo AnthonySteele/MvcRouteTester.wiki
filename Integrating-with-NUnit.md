@@ -12,11 +12,13 @@ using NUnit.Framework;
 
 public class NunitAssertEngine : IAssertEngine
 {
+	[System.Diagnostics.DebuggerNonUserCode]     
 	public void Fail(string message)
 	{
 		Assert.Fail(message);
 	}
 
+	[System.Diagnostics.DebuggerNonUserCode]
 	public void StringsEqualIgnoringCase(string s1, string s2, string message)
 	{
 		if (string.IsNullOrEmpty(s1) && string.IsNullOrEmpty(s2))
