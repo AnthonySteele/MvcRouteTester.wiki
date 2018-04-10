@@ -57,7 +57,7 @@ RouteAssert.GeneratesActionUrl(routes, "/SomeArea", new { action = "Index", cont
 Assuming that the routes are declared along these lines: 
 
 ```csharp
-routes = new HttpConfiguration();
+config = new HttpConfiguration();
 config.Routes.MapHttpRoute(
     name: "DefaultApi",
     routeTemplate: "api/{controller}/{id}",
